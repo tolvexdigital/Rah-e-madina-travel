@@ -174,12 +174,14 @@ button {
   border-radius: 999px;
   font-weight: 600;
   font-size: 0.76rem;
+  white-space: nowrap;
 }
 
 .topbar-right {
   display: flex;
   align-items: center;
   gap: 12px;
+  flex-shrink: 0;
 }
 
 .topbar-link {
@@ -187,6 +189,7 @@ button {
   align-items: center;
   gap: 6px;
   font-weight: 600;
+  white-space: nowrap;
   transition: color 0.2s ease;
 }
 
@@ -255,6 +258,7 @@ button {
   line-height: 1.05;
   color: var(--emerald-900);
   letter-spacing: -0.01em;
+  white-space: nowrap;
 }
 
 .brand-tagline {
@@ -263,6 +267,7 @@ button {
   letter-spacing: 0.12em;
   color: var(--gold-600);
   font-weight: 700;
+  white-space: nowrap;
 }
 
 .text-white {
@@ -276,7 +281,7 @@ button {
 .nav {
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 18px;
 }
 
 .nav-link {
@@ -287,6 +292,7 @@ button {
   align-items: center;
   gap: 4px;
   padding: 6px 0;
+  white-space: nowrap;
   transition: color 0.2s ease;
 }
 
@@ -1505,7 +1511,7 @@ button {
   }
 }
 
-@media (max-width: 860px) {
+@media (max-width: 1150px) {
   .nav,
   .header-wa-btn {
     display: none;
@@ -1513,6 +1519,9 @@ button {
   .mobile-menu-btn {
     display: flex;
   }
+}
+
+@media (max-width: 860px) {
   .special-grid,
   .services-grid,
   .testimonials-grid {
